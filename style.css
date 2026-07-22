@@ -1,0 +1,41 @@
+.main-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+}
+.heading{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.button{
+    padding: 40px 50px;
+    border-radius: 4px;
+    border: 1px solid black;
+}
+.box{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding-top: 40px;
+    cursor: pointer;
+}
+#yellow{
+    background-color: yellow;
+}
+#green{
+    background-color: rgb(3, 200, 3);
+}
+#red{
+    background-color: rgb(255, 43, 43);
+}
+#purple{
+    background-color: rgb(198, 2, 198);
+}
+#blue{
+    background-color: rgb(45, 194, 243);
+}
+#gray{
+    background-color: gray;
+}
